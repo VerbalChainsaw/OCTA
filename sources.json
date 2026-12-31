@@ -1,0 +1,80 @@
+{
+  "edition": "OCTA 1.2.0",
+  "source_policy": "This pack owns suite-edition skill instructions. Original upstream repositories own their scanner, schema and standalone implementation; source revisions below are exact imported baselines. Do not use historical copies to overwrite newer suite editions. Preserve native aliases.",
+  "skills": {
+    "ladder-audit": {
+      "origin": "https://github.com/VerbalChainsaw/golden-rules.git",
+      "revision": "98da26c961d57399484adad2de8c6729351d7e0c",
+      "source_path": "skills/ladder-audit",
+      "role": "core",
+      "source_sha256": "5162e5780a9cdfad04e48f5d4969e2bb0d51133f8a74bdc969d2c10964229b33"
+    },
+    "center-audit": {
+      "origin": "https://github.com/VerbalChainsaw/golden-rules.git",
+      "revision": "98da26c961d57399484adad2de8c6729351d7e0c",
+      "source_path": "skills/center-audit",
+      "role": "core",
+      "source_sha256": "c4dfdcf7bd6821dc9b3a199294bcb9ef987f1a953093a7b2709918d48a7233dc"
+    },
+    "center-multigeometry": {
+      "origin": "https://github.com/VerbalChainsaw/center-geo.git",
+      "revision": "c996d956682b8d758d137992dc0f82aee1fa5ae5",
+      "source_path": "skill/center-multigeometry",
+      "role": "core",
+      "source_sha256": "ba0272f448528f5536da0ffd5fe901c7176b9a8a74bd66e1155e3e04536de096"
+    },
+    "codeplan2": {
+      "origin": "https://github.com/VerbalChainsaw/codeplan2.git",
+      "revision": "3bfdd52fc0a80022bc2d009b2793b0499285b003",
+      "source_path": ".",
+      "role": "core",
+      "source_sha256": "f3e578a20100c02ec9d3a2b25cc1443e94b6568cf73300a7bb703f6dc1c9873c"
+    },
+    "regression-scout": {
+      "origin": "https://github.com/VerbalChainsaw/regression-scout.git",
+      "revision": "77791eec10f938cf420f623be3e3e1bbdf85abf2",
+      "source_path": ".",
+      "role": "companion",
+      "source_sha256": "0cb2bb7239b71cb81c08b31a0bb7de03be7a479b9e96f82816880487eb7f5488"
+    },
+    "director-evidence-first-delivery": {
+      "origin": "https://github.com/VerbalChainsaw/Director-Engineering-Cycle",
+      "revision": "83db4f529a40f8fac05cff6f382fbfc2a615e1a5",
+      "source_path": "skills/director-evidence-first-delivery",
+      "role": "companion",
+      "source_sha256": "f7bc9e25b7718b3e2e7cbcf8c5daa25e0645391a35e7b5a5e36cebb81fbb8b1e"
+    },
+    "check-intent": {
+      "origin": "https://github.com/VerbalChainsaw/QUADRA",
+      "source_path": "skills/check-intent",
+      "role": "companion",
+      "source_sha256": "a1ef262e3ae65118cd46ec9664fd13ca9418499822adf1c27f7f1dbadce40297",
+      "revision": "6b013033fdb6050fea259b8ada532297b9931122"
+    },
+    "check-ui-intent": {
+      "origin": "https://github.com/VerbalChainsaw/QUADRA",
+      "source_path": "skills/check-ui-intent",
+      "role": "companion",
+      "source_sha256": "adae609e77716ae7ab3cd3cec199d309402cb32a0d7484a65249b5b16b4ec1c8",
+      "revision": "6b013033fdb6050fea259b8ada532297b9931122"
+    },
+    "quadra-octa": {
+      "origin": "QUADRA OCTA suite selector",
+      "source_path": "skills/quadra-octa",
+      "role": "selector",
+      "source_sha256": "c10fa245b0d7adb53a94d9aa937b6de4e3f470a5bd859a984bea1a8645c4ca88"
+    }
+  },
+  "runtime": {
+    "center-geo": {
+      "version": "0.3.0",
+      "source_revision": "c996d956682b8d758d137992dc0f82aee1fa5ae5",
+      "artifact": "runtime/center-geo-0.3.0.tgz",
+      "lock": "runtime/center-geo-0.3.0.lock.json",
+      "artifact_sha256": "c7debfdcf2087b905da405a454e619d4254db52eded186218b5cf2bf281df391",
+      "lock_sha256": "989357c59194cef0582ddd4dd01806d3484ed71f3a789b7c85c1a90b4b1e5716",
+      "build": "npm run build (actual upstream source); npm pack --ignore-scripts from compiled tracked package; dependencies installed with npm ci --omit=dev --ignore-scripts."
+    }
+  },
+  "brand": "OCTA"
+}

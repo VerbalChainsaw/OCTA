@@ -1,0 +1,2 @@
+# Design
+Eight self-contained Agent Skills and a lightweight routing selector installed together; four core, four optional-at-invocation companions. Native aliases and true categorized paths mapped without duplicate implementations. Manifest validates hashes, internal references, generated host discovery text and runtime archive/lock. Runtime explicitly prepared when missing; known positive/negative scanner probe precedes actual skill mutation. Scoped installer/backup/rollback; no daemon, hook, new store or automatic model call.

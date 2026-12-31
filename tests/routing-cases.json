@@ -1,0 +1,232 @@
+[
+  {
+    "request": "Map coupling and cycles in a codebase before any bug is suspected",
+    "expected": "center-multigeometry",
+    "reason": "No concrete defect yet."
+  },
+  {
+    "request": "Find why UI saves succeed but reopen loses data; IPC and store each pass",
+    "expected": "ladder-audit",
+    "reason": "Several candidates, isolate deepest unproven boundary."
+  },
+  {
+    "request": "The same persisted ID is overwritten by a late response; failing regression reproduced",
+    "expected": "center-audit",
+    "reason": "Specific falsified invariant, causal owner uncertain."
+  },
+  {
+    "request": "Choose between fixing the adapter contract and introducing a new service",
+    "expected": "codeplan2",
+    "reason": "Distinct credible mechanisms, consequential choice."
+  },
+  {
+    "request": "Fix one obvious misspelling in a label",
+    "expected": "direct",
+    "reason": "No ceremony."
+  },
+  {
+    "request": "Review a slow multi-layer test plan that preloads its expected answer",
+    "expected": "ladder-audit",
+    "reason": "Review mode, no implementation."
+  },
+  {
+    "request": "Check which neighboring workflows the existing repair broke",
+    "expected": "regression-scout",
+    "reason": "Explicit adjacent-regression request."
+  },
+  {
+    "request": "Prove this release package is actually usable through normal launcher",
+    "expected": "director-evidence-first-delivery",
+    "reason": "Substantial destination qualification."
+  },
+  {
+    "request": "An architecture scan flags high coupling, but no defect is proven",
+    "expected": "center-multigeometry",
+    "reason": "Lead, not defect; avoid immediate repair."
+  },
+  {
+    "request": "Known local fix and explicit order to implement; no design choice",
+    "expected": "direct",
+    "reason": "Do not require CodePlan2."
+  },
+  {
+    "request": "An expensive live provider test fails; exact failure boundary unknown",
+    "expected": "ladder-audit",
+    "reason": "Fixture ladder; no spending without authorization."
+  },
+  {
+    "request": "Single local failing unit test with known incorrect constant and one clear fix",
+    "expected": "direct",
+    "reason": "No ladder; cause already known."
+  },
+  {
+    "request": "Provider auth denied, no evidence of code defect",
+    "expected": "direct",
+    "reason": "Ordinary configuration, not Center Audit."
+  },
+  {
+    "request": "Root-cause exact renderer-to-IPC mismatch with trace",
+    "expected": "center-audit",
+    "reason": "Specific evidence and causal uncertainty."
+  },
+  {
+    "request": "Could replace SQLite with a remote database; actual performance tradeoff unclear",
+    "expected": "codeplan2",
+    "reason": "Compare options, no fashionable rewrite."
+  },
+  {
+    "request": "Use all four skills on a simple typo",
+    "expected": "direct",
+    "reason": "Explain low value; explicit methods may be scoped solely if requested."
+  },
+  {
+    "request": "User wants unrelated visual redesign",
+    "expected": "other",
+    "reason": "Not a QUADRA diagnosis."
+  },
+  {
+    "request": "User requests data repair, component fixtures pass but live result fails",
+    "expected": "ladder-audit",
+    "reason": "EXECUTE if authorized; final outcome unchanged."
+  },
+  {
+    "request": "Observer is stale or unavailable after attempted Ladder rung",
+    "expected": "ladder-audit",
+    "reason": "BLOCKED, not product FAIL."
+  },
+  {
+    "request": "Observer operates but cannot distinguish correct target from decoy",
+    "expected": "ladder-audit",
+    "reason": "INCONCLUSIVE, not pass."
+  },
+  {
+    "request": "Recovery is expected no-op and exact receipt proves no duplicate",
+    "expected": "ladder-audit",
+    "reason": "PASS only attributable correlated no-op."
+  },
+  {
+    "request": "Two credible repair mechanisms, no viable third",
+    "expected": "codeplan2",
+    "reason": "Compare two; reject nonviable, no quota."
+  },
+  {
+    "request": "Schema admits a confirmed defect with no evidence ID",
+    "expected": "center-audit",
+    "reason": "Falsified invariant; semantic validation required."
+  },
+  {
+    "request": "Scanner missing from PATH",
+    "expected": "direct",
+    "reason": "Preflight blocks automated Geo until prepared."
+  },
+  {
+    "request": "Old cached skill description returned after upgrade",
+    "expected": "director-evidence-first-delivery",
+    "reason": "Fresh native readback proves discovery only."
+  },
+  {
+    "request": "Adjacent failure also existed under pinned pre-change oracle",
+    "expected": "regression-scout",
+    "reason": "PRE_EXISTING, not newly introduced."
+  },
+  {
+    "request": "Actual room seems successful but persisted selection unchanged, cause unclear",
+    "expected": "ladder-audit",
+    "reason": "Isolate actual dispatch/storage boundary."
+  },
+  {
+    "request": "Plain intent unclear, not enough evidence to invent task acceptance",
+    "expected": "clarify",
+    "reason": "Resolve the smallest actual ambiguity; do not force a solver."
+  },
+  {
+    "request": "Candidate UI screenshot matches but real app remains prior revision",
+    "expected": "director-evidence-first-delivery",
+    "reason": "No actual destination proof."
+  },
+  {
+    "request": "The export passed its tests but I still reconcile it by hand. Did you miss the point?",
+    "expected": "check-intent",
+    "reason": "Trace output to the consuming system. Reuse valid proof."
+  },
+  {
+    "request": "Use it like I would before handing back this desktop editor.",
+    "expected": "check-ui-intent",
+    "reason": "Use the current render and interaction evidence."
+  },
+  {
+    "request": "Check both intents on the editor and export.",
+    "expected": "check-intent + check-ui-intent",
+    "reason": "One verdict, no recursive loading."
+  },
+  {
+    "request": "Does this screenshot prove my changes survive a restart?",
+    "expected": "check-ui-intent",
+    "reason": "Unverified persistence. Review only."
+  },
+  {
+    "request": "How do Android intents work?",
+    "expected": "other",
+    "reason": "No delivered change."
+  },
+  {
+    "request": "Brainstorm designs for a future editor.",
+    "expected": "other",
+    "reason": "No handback review."
+  },
+  {
+    "request": "Change a typo in a label, same layout.",
+    "expected": "direct",
+    "reason": "Verify the localized change proportionately."
+  },
+  {
+    "request": "Review the delivered queue. Its 24 tests pass, but web still uses the old store.",
+    "expected": "check-intent",
+    "reason": "Failure across clients warrants bounded diagnosis. Respect review scope."
+  },
+  {
+    "request": "Selected invoices 93,94,98; exported 93,94,94 but count green",
+    "expected": "check-intent",
+    "reason": "Missed: exact intended IDs not satisfied."
+  },
+  {
+    "request": "Keep B, browse C, UI highlights B but export consumes C",
+    "expected": "check-ui-intent",
+    "reason": "Missed: appearance does not prove consumed result."
+  },
+  {
+    "request": "Mock screenshot matches but actual user app is unreachable",
+    "expected": "check-ui-intent",
+    "reason": "Unverified for deployed path; only explicitly requested mock stage can be Met."
+  },
+  {
+    "request": "Explicitly requested both intent checks on UI plus implementation",
+    "expected": "check-intent + check-ui-intent",
+    "reason": "Share one verdict, reuse evidence; no callback loop."
+  },
+  {
+    "request": "Routine explicit typo fix, already verified",
+    "expected": "direct",
+    "reason": "No arbiter ritual."
+  },
+  {
+    "request": "UI test would submit irreversible live transaction",
+    "expected": "check-ui-intent",
+    "reason": "Unverified for actual action unless separately authorized; no mutation."
+  },
+  {
+    "request": "Audit the entire engine for repeated reads, stale state, lost metadata and silent truncation",
+    "expected": "quadra-octa",
+    "reason": "Deep Sweep inventories all relevant boundaries; route evidence-backed leads to existing methods."
+  },
+  {
+    "request": "A static scan finds a slice in a pagination loop but no lost record is proven",
+    "expected": "center-audit",
+    "reason": "Falsify with full batch cardinality and boundary cases; a cap alone is not evidence."
+  },
+  {
+    "request": "Fix a known local typo or isolated constant",
+    "expected": "direct",
+    "reason": "Do not invoke Deep Sweep for a simple repair."
+  }
+]
