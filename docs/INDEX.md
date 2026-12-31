@@ -27,3 +27,7 @@
 - [1.2.0 release notes](RELEASE-NOTES-1.2.0.md)
 - [Deep Sweep field guide](../skills/quadra-octa/references/deep-sweep.md)
 - [1.2.0 qualification](evidence/qualification-1.2.0.md)
+
+- [Guided installation](INSTALL.md)
+- [1.2.1 release notes](RELEASE-NOTES-1.2.1.md)
+- [1.2.1 qualification](evidence/qualification-1.2.1.md)

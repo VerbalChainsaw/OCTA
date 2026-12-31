@@ -1,0 +1,8 @@
+# OCTA 1.2.1 release qualification
+
+- 52 automated tests passed on Windows and native Ubuntu WSL; all 51 manifest payload hashes qualified.
+- Before repair, a two-prefix Git fixture (one readable Python file, one unsupported Gradle Kotlin file) reported exit 0. The new regression proves exit 2 with exact per-prefix selected/scanned/unsupported accounting. No global scan total can mask an uncovered explicitly requested prefix.
+- The packaged Windows x64 single-file executable passed read-only preview, fresh 39-file install, receipt preview, rollback, and explicit missing-scanner failure with no skill writes. A fresh-runtime run restricted PATH to Node and Windows system commands (no Python or Center Geo). It prepared the pinned npm runtime, installed all 39 files, returned 2 with a PATH warning, then passed preflight with the prepared bin added to the disposable process PATH. The final rebuild after the PATH-plan correction repeated actual install and rollback.
+- Portable installer ran natively under Ubuntu WSL; fresh 39-file install and rollback succeeded. No actual Mac qualification; macOS and Windows ARM use the portable source path.
+- All six physical Windows skill roots (Codex/Agents shared, Claude, DeepSeek, OpenCode, Cline, Hermes) and native WSL Codex were upgraded only after comparing old conflicting bytes to the prior release. All 39 files verified at each target. Actual agent model invocation remains a separate check.
+- CPython 3.11.9 x64 and PyInstaller 6.16.0 produced the unsigned executable; build dependencies are pinned. The release includes checksums and upstream notices. No admin install, model call or paid CI.

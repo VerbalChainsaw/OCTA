@@ -1,5 +1,5 @@
 {
-  "edition": "OCTA 1.2.0",
+  "edition": "OCTA 1.2.1",
   "source_policy": "This pack owns suite-edition skill instructions. Original upstream repositories own their scanner, schema and standalone implementation; source revisions below are exact imported baselines. Do not use historical copies to overwrite newer suite editions. Preserve native aliases.",
   "skills": {
     "ladder-audit": {

@@ -15,7 +15,7 @@ import tarfile
 import tempfile
 import uuid
 
-PACK = Path(__file__).resolve().parents[1]
+PACK = Path(sys._MEIPASS) if getattr(sys, "frozen", False) else Path(__file__).resolve().parents[1]
 CORE = ("center-multigeometry", "ladder-audit", "center-audit", "codeplan2")
 INTENTS = ("check-intent", "check-ui-intent")
 COMPANIONS = ("regression-scout", "director-evidence-first-delivery") + INTENTS

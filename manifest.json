@@ -45,9 +45,9 @@
     "skills/ladder-audit/references/output-template.md": "f030b4602dacce2dc518f167026932add4a8853130af3ae714d66e67e3391ea3",
     "skills/ladder-audit/references/review-mode.md": "3f0f2d6a342f4fe3f9a923bf8af1ff82998e2fe3f6100d366270ae9d48bbfb82",
     "skills/ladder-audit/references/worked-examples.md": "94656318c01bbadceee03ae8cd6b8dbc21659e0b8985bca25ff0513f485dc015",
-    "skills/quadra-octa/SKILL.md": "2e79252edce6802c26bba4f232ee0862d3d5ab636d87ba1bfdef84361003027f",
-    "skills/quadra-octa/references/deep-sweep.md": "4d6e5a23cf9cf89b3183637754e1a0de753170846194293187a9f470e5609abd",
-    "skills/quadra-octa/scripts/audit-leads.py": "b23e2f1c3f125ee2a7c319daeef02653eb685737a79efc3000728dbfc67297fa",
+    "skills/quadra-octa/SKILL.md": "413396e725ffaca3d151beb0b817f96f131ea076ea96b830f033632d5f379a94",
+    "skills/quadra-octa/references/deep-sweep.md": "1698af5850dfe7879892dc537ed926a25626809b94634fb943823d4922e22142",
+    "skills/quadra-octa/scripts/audit-leads.py": "a75e21e96a28060360cd9d958650db1792554e1bb89adfccba49b0c815873518",
     "skills/regression-scout/LICENSE": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
     "skills/regression-scout/SKILL.md": "b30443bf2ad8ec003b5d0608eb4280855088bb3ae7dd47301b05dab57d141b98",
     "skills/regression-scout/references/check-matrix.md": "cee53b9bb055c3c1bd12bc249244a6b7e6d5b1cad19309fcda89ca04d81c4c20",
@@ -60,7 +60,7 @@
     "variants/hermes/codeplan2.md": "49367e5b914b1da31de6d5e34889e4366080d1fa4f706d496e7868b26c3e08fa",
     "variants/hermes/director-evidence-first-delivery.md": "3a413abd5c178f57552e1a517216f1e9b9f02fb441d31be1f54e63942d40f594",
     "variants/hermes/ladder-audit.md": "5b51e3dbdf81a7df6a3ef146b021e899592a1f1f9d70ddeeaf760d4b99e1d87a",
-    "variants/hermes/quadra-octa.md": "66a30e6bfbf7b6c372b26b7de5f26bee8c721b6c29c1a0363ff2d94592b1f499",
+    "variants/hermes/quadra-octa.md": "482f16c8119871292d85fde68013acde893af8c98fe54b2e153fc30fe55e74c9",
     "variants/hermes/regression-scout.md": "46eb577b58f40867d7d1572d898bcc343ffbba9f1eaeb2c98eff3b3a119f8d4b",
     "variants/hermes/structural-risk-mapping.md": "2705ffc40157135293097769075a176b90344cd5f0b230deb4618fe9b9b48a3c"
   },
@@ -68,5 +68,5 @@
   "selectors": [
     "quadra-octa"
   ],
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

@@ -9,7 +9,7 @@ This is a small selector, not a ninth engineering method, system doctrine, autom
 
 - CORE: center-multigeometry (Center Geo; Hermes structural-risk-mapping), ladder-audit, center-audit, codeplan2.
 - FULL: the same four plus regression-scout, director-evidence-first-delivery, check-intent, check-ui-intent.
-- If the user names a subset, use that subset. If they ask for QUADRA without a mode, select the smallest applicable subset of the installed eight; do not ask merely to choose a mode. When explicitly asked to apply all four/eight, consider each against the task and state a brief reason for any not applicable rather than manufacture redundant work.
+- If the user names a subset, use that subset. If they ask for OCTA or QUADRA without a mode, select the smallest applicable subset of the installed eight; do not ask merely to choose a mode. When explicitly asked to apply all four/eight, consider each against the task and state a brief reason for any not applicable rather than manufacture redundant work.
 
 - DEEP SWEEP: for explicit comprehensive engineering, repeated-work, data integrity, freshness, handoff or silent-failure audits, open [deep sweep](references/deep-sweep.md). This is a coverage mode using the same eight instruments, not an additional skill. Scope and reconcile all relevant boundaries; do not turn local fixes into whole-repo surveys.
 

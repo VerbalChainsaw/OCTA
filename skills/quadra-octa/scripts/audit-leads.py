@@ -55,21 +55,31 @@ def scan(root, prefixes=(), all_leads=False):
     counts = collections.Counter()
     by_file = {key: collections.Counter() for key in PATTERNS}
     scanned = 0
+    scope_status = {n: collections.Counter() for n in normalized}
+    def record(path, outcome):
+        for n, counts in scope_status.items():
+            if path == n or path.startswith(n + "/"):
+                counts[outcome] += 1
     for path in selected:
+        record(path, "selected")
         file = root / path
         if file.suffix.lower() not in SOURCE:
             unsupported[file.suffix.lower() or "(none)"] += 1
+            record(path, "unsupported")
             continue
         try:
             # Do not follow a tracked symlink or linked parent outside the checkout.
             if file.is_symlink() or not file.resolve().is_relative_to(root):
                 linked.append(path)
+                record(path, "linked_skipped")
                 continue
             lines = file.read_text(encoding="utf-8-sig", errors="strict").splitlines()
         except (OSError, UnicodeError, ValueError) as exc:
             errors.append({"path":path,"error":type(exc).__name__})
+            record(path, "read_errors")
             continue
         scanned += 1
+        record(path, "scanned")
         for i, line in enumerate(lines, 1):
             for key, pattern in COMPILED.items():
                 if pattern.search(line):
@@ -81,6 +91,8 @@ def scan(root, prefixes=(), all_leads=False):
             "tracked_changed_in_scope":changed,"untracked_source_in_scope":untracked,
             "tracked":len(tracked),
             "selected":len(selected),"outside_scope":len(tracked)-len(selected),
+            "prefix_coverage":{n:{k:c[k] for k in ("selected","scanned","unsupported","linked_skipped","read_errors")} for n,c in scope_status.items()},
+            "uncovered_prefixes":[n for n,c in scope_status.items() if not c["scanned"]],
             "scanned":scanned,"unsupported":dict(unsupported),"linked_skipped":linked,
             "read_errors":errors,"counts":{k:counts[k] for k in PATTERNS},
             "lead_detail":"all" if all_leads else "summary; rerun --all-leads for every location",
@@ -100,7 +112,7 @@ def main(argv=None):
         print(json.dumps({"error":str(exc)}), file=sys.stderr)
         return 1
     print(json.dumps(result, ensure_ascii=True))
-    return 2 if result["read_errors"] or result["linked_skipped"] or result["untracked_source_in_scope"] or not result["scanned"] else 0
+    return 2 if result["read_errors"] or result["linked_skipped"] or result["untracked_source_in_scope"] or result["uncovered_prefixes"] or not result["scanned"] else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())

@@ -82,3 +82,14 @@ class DeepSweep(unittest.TestCase):
         self.assertIsNone(result["leads"])
         self.assertIn("--all-leads", result["lead_detail"])
         self.assertEqual(result["top_files"]["reuse"][0]["matches"], 6001)
+
+    def test_mixed_prefix_uncovered_source_is_incomplete(self):
+        (self.root / "engine").mkdir()
+        (self.root / "engine" / "build.gradle.kts").write_text("plugins {}", encoding="utf-8")
+        subprocess.run(["git", "-C", str(self.root), "add", "engine"], check=True)
+        result = subprocess.run([sys.executable, str(SCRIPT), str(self.root), "--prefix", "src", "--prefix", "engine"], capture_output=True, text=True)
+        self.assertEqual(result.returncode, 2)
+        data = json.loads(result.stdout)
+        self.assertEqual(data["uncovered_prefixes"], ["engine"])
+        self.assertEqual(data["prefix_coverage"]["src"]["scanned"], 1)
+        self.assertEqual(data["prefix_coverage"]["engine"]["unsupported"], 1)

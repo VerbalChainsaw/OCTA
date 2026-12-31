@@ -2,7 +2,7 @@
 
 ![OCTA | Eight engineering instruments](assets/quadra-octa-splash.svg)
 
-**Map. Isolate. Prove. Decide.** Current release: 1.2.0. Four independently selectable engineering skills, with four optional-at-invocation companions. Not a doctrine, orchestration service, forced checklist, or new permission system.
+**Map. Isolate. Prove. Decide.** Current release: 1.2.1. Four independently selectable engineering skills, with four optional-at-invocation companions. Not a doctrine, orchestration service, forced checklist, or new permission system.
 
 | Core | Native invocation | Use when |
 |---|---|---|
@@ -45,7 +45,13 @@ Use the native skill selector by its stable name:
 
 The selector is not a ninth engineering instrument. It selects appropriate methods and retains the same outcome; where the user explicitly requests each method, it gives a brief applicability disposition rather than invent unnecessary work.
 
-## Install the complete pack
+## Install OCTA
+
+**[Download Windows Setup](https://github.com/VerbalChainsaw/OCTA/releases/latest/download/OCTA-Setup-win-x64.exe)** | **[Portable Linux/macOS package](https://github.com/VerbalChainsaw/OCTA/releases/latest/download/OCTA-portable.zip)**
+
+Open Setup, select existing agent profiles, and approve the displayed changes. The Windows x64 executable bundles Python. The portable package uses Python 3.9+; both reuse or prepare the same pinned Center Geo scanner (Node.js/npm required if missing). [Installation and troubleshooting](docs/INSTALL.md).
+
+### Advanced source installation
 
 All eight methods and the lightweight suite selector install together by default. Companions remain optional to **invoke**, never optional to install. Stable native names and Hermes compatibility routes are preserved. Python 3.9+ required; Windows, Linux and macOS-compatible standard-library installer.
 
